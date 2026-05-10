@@ -1,0 +1,81 @@
+/* ═══════════════════════════════════════════════════════════════
+   gmx-ds · Design System del Gobierno de México 2024–2030
+   v1.24.0 · MIT License
+   https://github.com/aprendomx/gmx-ds
+   ═══════════════════════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Noto+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap');
+
+:root {
+  /* ─── Colores institucionales · primarios ─── */
+  --gm-guinda:        #9b2247;  /* Pantone 7420 C */
+  --gm-guinda-oscuro: #611232;  /* Pantone 7421 C */
+  --gm-verde:         #1e5b4f;  /* Pantone 626 C */
+  --gm-verde-oscuro:  #002f2a;  /* Pantone 627 C */
+  --gm-oro:           #a57f2c;  /* Pantone 1255 C */
+
+  /* ─── Colores institucionales · secundarios ─── */
+  --gm-arena:         #e6d194;  /* Pantone 7402 C */
+  --gm-negro:         #161a1d;  /* Pantone Neutral Black C */
+  --gm-gris:          #98989a;  /* Pantone Cool Gray 7 C */
+
+  /* ─── Neutros y escala de grises institucional ─── */
+  --gm-blanco:  #ffffff;
+  --gm-gris-70: #4d4d4d;
+  --gm-gris-50: #808080;
+  --gm-gris-20: #cccccc;
+
+  /* ─── Tipografía ─── */
+  --gm-font-display: 'Patria', 'Fraunces', Georgia, serif;
+  --gm-font-body:    'Noto Sans', system-ui, -apple-system, sans-serif;
+  --gm-font-mono:    'JetBrains Mono', 'SF Mono', Consolas, monospace;
+
+  /* Pesos · Patria */
+  --gm-fw-patria-light:   300;
+  --gm-fw-patria-regular: 400;
+  --gm-fw-patria-bold:    700;
+
+  /* Pesos · Noto Sans */
+  --gm-fw-thin:       100;
+  --gm-fw-extralight: 200;
+  --gm-fw-light:      300;
+  --gm-fw-regular:    400;
+  --gm-fw-medium:     500;
+  --gm-fw-semibold:   600;
+  --gm-fw-bold:       700;
+  --gm-fw-extrabold:  800;
+  --gm-fw-black:      900;
+
+  /* Escala tipográfica */
+  --gm-text-display: clamp(48px, 7vw, 88px);
+  --gm-text-h1:      clamp(32px, 4vw, 48px);
+  --gm-text-h2:      28px;
+  --gm-text-h3:      22px;
+  --gm-text-lg:      18px;
+  --gm-text-base:    15px;
+  --gm-text-sm:      13px;
+  --gm-text-xs:      11px;
+
+  /* ─── Espaciado ─── */
+  --gm-space-1:  4px;
+  --gm-space-2:  8px;
+  --gm-space-3:  12px;
+  --gm-space-4:  16px;
+  --gm-space-5:  24px;
+  --gm-space-6:  32px;
+  --gm-space-7:  48px;
+  --gm-space-8:  64px;
+  --gm-space-9:  96px;
+  --gm-space-10: 128px;
+
+  /* ─── Sistema modular X / Y para plecas y editorial ─── */
+  --gm-x: calc(100vh / 10);          /* Módulo X · 1/10 de altura */
+  --gm-y: calc(var(--gm-x) / 5);     /* Módulo Y · 1/5 de X */
+
+  /* ─── Línea dorada (uso EXCLUSIVO APF) ─── */
+  --gm-line-dorada: 2px solid var(--gm-oro);
+
+  /* ─── Radios ─── */
+  --gm-radius-sm: 2px;
+  --gm-radius-md: 4px;
+}

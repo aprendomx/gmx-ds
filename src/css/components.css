@@ -1,0 +1,208 @@
+/* ═══════════════════════════════════════════════════════════════
+   gmx-ds · Componentes institucionales
+   Requiere tokens.css
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ─── Imagotipo ─── */
+.gmx-imagotipo {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--gm-font-display);
+  line-height: 0.9;
+}
+
+.gmx-imagotipo__escudo {
+  /* Reemplazar con el SVG oficial del Escudo Nacional */
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  background: currentColor;
+  mask-image: var(--gmx-escudo-svg, none);
+  -webkit-mask-image: var(--gmx-escudo-svg, none);
+  color: var(--gm-oro);
+}
+
+.gmx-imagotipo__wordmark {
+  display: flex;
+  flex-direction: column;
+}
+
+.gmx-imagotipo__wordmark-top {
+  font-size: 18px;
+  font-weight: var(--gm-fw-patria-regular);
+  color: var(--gm-negro);
+  letter-spacing: -0.01em;
+}
+
+.gmx-imagotipo__wordmark-bottom {
+  font-size: 32px;
+  font-weight: var(--gm-fw-patria-bold);
+  color: var(--gm-guinda-oscuro);
+  letter-spacing: -0.02em;
+  margin-top: -2px;
+}
+
+/* Variante vertical */
+.gmx-imagotipo--vertical {
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
+.gmx-imagotipo--vertical .gmx-imagotipo__wordmark { order: 1; align-items: center; }
+.gmx-imagotipo--vertical .gmx-imagotipo__escudo { order: 2; }
+
+/* Variante sobre fondos oscuros */
+.gmx-imagotipo--dark .gmx-imagotipo__wordmark-top,
+.gmx-imagotipo--dark .gmx-imagotipo__wordmark-bottom {
+  color: var(--gm-blanco);
+}
+.gmx-imagotipo--dark .gmx-imagotipo__escudo { color: var(--gm-arena); }
+
+/* Variante alto contraste · una tinta */
+.gmx-imagotipo--mono .gmx-imagotipo__wordmark-top,
+.gmx-imagotipo--mono .gmx-imagotipo__wordmark-bottom { color: currentColor; }
+.gmx-imagotipo--mono .gmx-imagotipo__escudo { color: currentColor; }
+
+/* ─── Firma de Secretaría ─── */
+.gmx-firma {
+  font-family: var(--gm-font-display);
+  line-height: 1;
+}
+
+.gmx-firma__nombre {
+  font-size: 28px;
+  font-weight: var(--gm-fw-patria-bold);
+  color: var(--gm-guinda-oscuro);
+}
+
+.gmx-firma__descriptivo {
+  display: block;
+  font-family: var(--gm-font-body);
+  font-size: 9px;
+  font-weight: var(--gm-fw-regular);
+  color: var(--gm-negro);
+  letter-spacing: 0.05em;
+  margin-top: 3px;
+}
+
+/* ─── Pleca de publicidad ─── */
+.gmx-pleca {
+  display: grid;
+  grid-template-rows: 1fr auto auto;
+  background: var(--gm-blanco);
+}
+
+.gmx-pleca__arte { padding: var(--gm-space-5); }
+
+.gmx-pleca__creditos {
+  background: var(--gm-blanco);
+  border-top: var(--gm-line-dorada);
+  padding: var(--gm-space-3) var(--gm-space-4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--gm-space-4);
+}
+
+.gmx-pleca__legales {
+  background: var(--gm-guinda-oscuro);
+  color: var(--gm-arena);
+  font-family: var(--gm-font-mono);
+  font-size: 9px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 5px var(--gm-space-4);
+  text-align: center;
+}
+
+/* Variantes cromáticas de pleca */
+.gmx-pleca--guinda .gmx-pleca__legales { background: var(--gm-guinda-oscuro); }
+.gmx-pleca--verde .gmx-pleca__legales  { background: var(--gm-verde-oscuro); }
+.gmx-pleca--oro .gmx-pleca__legales    { background: var(--gm-oro); color: var(--gm-blanco); }
+.gmx-pleca--gris .gmx-pleca__legales   { background: var(--gm-gris); color: var(--gm-blanco); }
+
+/* ─── Divisor (línea dorada) ─── */
+.gmx-divisor {
+  width: 1px;
+  height: 24px;
+  background: var(--gm-oro);
+  flex-shrink: 0;
+}
+
+.gmx-divisor--horizontal {
+  width: 100%;
+  height: 1px;
+}
+
+/* ─── Convivencia de imagotipos ─── */
+.gmx-convivencia {
+  display: flex;
+  align-items: center;
+  gap: var(--gm-space-4);
+}
+
+.gmx-convivencia--vertical {
+  flex-direction: column;
+}
+
+/* ─── Encabezado institucional ─── */
+.gmx-header {
+  background: var(--gm-guinda-oscuro);
+  color: var(--gm-blanco);
+  padding: var(--gm-space-5) var(--gm-space-7);
+  border-bottom: var(--gm-line-dorada);
+}
+
+.gmx-header__title {
+  font-family: var(--gm-font-display);
+  font-weight: var(--gm-fw-patria-bold);
+  font-size: var(--gm-text-h2);
+  color: var(--gm-blanco);
+}
+
+/* ─── Tarjeta institucional ─── */
+.gmx-card {
+  background: var(--gm-blanco);
+  border: 1px solid var(--gm-gris-20);
+  border-top: 3px solid var(--gm-guinda);
+  padding: var(--gm-space-5);
+}
+
+.gmx-card__title {
+  font-family: var(--gm-font-display);
+  font-weight: var(--gm-fw-patria-bold);
+  color: var(--gm-guinda-oscuro);
+  font-size: var(--gm-text-h3);
+  margin-bottom: var(--gm-space-3);
+}
+
+/* ─── Botón institucional ─── */
+.gmx-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--gm-space-2);
+  padding: var(--gm-space-3) var(--gm-space-5);
+  font-family: var(--gm-font-body);
+  font-weight: var(--gm-fw-semibold);
+  font-size: var(--gm-text-sm);
+  letter-spacing: 0.02em;
+  background: var(--gm-guinda-oscuro);
+  color: var(--gm-blanco);
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.gmx-btn:hover { background: var(--gm-guinda); }
+
+.gmx-btn--secondary {
+  background: transparent;
+  color: var(--gm-guinda-oscuro);
+  border: 1px solid var(--gm-guinda-oscuro);
+}
+
+.gmx-btn--secondary:hover {
+  background: var(--gm-guinda-oscuro);
+  color: var(--gm-blanco);
+}

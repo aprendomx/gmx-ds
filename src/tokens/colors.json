@@ -1,0 +1,96 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "color": {
+    "primary": {
+      "guinda": {
+        "$value": "#9b2247",
+        "$description": "Color institucional principal · Pantone 7420 C",
+        "$extensions": {
+          "pantone": "7420 C",
+          "cmyk": "29/98/59/18",
+          "rgb": "156/35/72"
+        }
+      },
+      "guinda-oscuro": {
+        "$value": "#611232",
+        "$description": "Guinda oscuro para títulos y plecas · Pantone 7421 C",
+        "$extensions": {
+          "pantone": "7421 C",
+          "cmyk": "42/96/56/48",
+          "rgb": "98/19/51"
+        }
+      },
+      "verde": {
+        "$value": "#1e5b4f",
+        "$description": "Verde institucional · Pantone 626 C",
+        "$extensions": {
+          "pantone": "626 C",
+          "cmyk": "83/39/65/37",
+          "rgb": "30/91/79"
+        }
+      },
+      "verde-oscuro": {
+        "$value": "#002f2a",
+        "$description": "Verde oscuro · Pantone 627 C",
+        "$extensions": {
+          "pantone": "627 C",
+          "cmyk": "87/51/67/68",
+          "rgb": "0/47/42"
+        }
+      },
+      "oro": {
+        "$value": "#a57f2c",
+        "$description": "Oro · línea divisoria APF y acentos · Pantone 1255 C",
+        "$extensions": {
+          "pantone": "1255 C",
+          "cmyk": "32/46/100/10",
+          "rgb": "166/128/45"
+        }
+      }
+    },
+    "secondary": {
+      "arena": {
+        "$value": "#e6d194",
+        "$description": "Arena · Pantone 7402 C",
+        "$extensions": {
+          "pantone": "7402 C",
+          "cmyk": "10/14/48/0",
+          "rgb": "231/210/149"
+        }
+      },
+      "negro": {
+        "$value": "#161a1d",
+        "$description": "Negro neutral · Pantone Neutral Black C",
+        "$extensions": {
+          "pantone": "Neutral Black C",
+          "cmyk": "77/68/63/76",
+          "rgb": "23/27/30"
+        }
+      },
+      "gris": {
+        "$value": "#98989a",
+        "$description": "Gris frío · Pantone Cool Gray 7 C",
+        "$extensions": {
+          "pantone": "Cool Gray 7 C",
+          "cmyk": "43/35/34/01",
+          "rgb": "152/152/154"
+        }
+      }
+    },
+    "neutral": {
+      "blanco": { "$value": "#ffffff" },
+      "gris-70": {
+        "$value": "#4d4d4d",
+        "$description": "Negro 70% para imagotipo en escala de grises"
+      },
+      "gris-50": {
+        "$value": "#808080",
+        "$description": "Negro 50% para Secretarías en escala de grises"
+      },
+      "gris-20": {
+        "$value": "#cccccc",
+        "$description": "Negro 20% para versión suave"
+      }
+    }
+  }
+}

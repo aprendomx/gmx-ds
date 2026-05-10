@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pleca publicitaria · gmx-ds</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@300;400;700&family=Noto+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../src/gmx-ds.css">
+  <style>
+    body { margin: 0; font-family: var(--gmx-font-body); }
+    .demo {
+      width: 600px;
+      height: 800px;
+      margin: 32px auto;
+      border: 1px solid #ddd;
+      display: grid;
+      grid-template-rows: 1fr auto;
+    }
+    .demo__arte {
+      background: var(--gmx-arena);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gmx-guinda-oscuro);
+      font-family: var(--gmx-font-display);
+      font-size: 48px;
+    }
+    code { font-family: var(--gmx-font-mono); }
+  </style>
+</head>
+<body>
+  <div class="demo">
+    <div class="demo__arte">Programa de Bienestar</div>
+    <div class="gmx-pleca">
+      <div class="gmx-pleca__creditos">
+        <div class="gmx-imagotipo">
+          <div class="gmx-imagotipo__escudo" style="background: var(--gmx-oro); border-radius: 50%;"></div>
+          <div class="gmx-imagotipo__wordmark">
+            <span class="gmx-imagotipo__top">Gobierno de</span>
+            <span class="gmx-imagotipo__bottom">México</span>
+          </div>
+        </div>
+        <div class="gmx-pleca__divisor"></div>
+        <div class="gmx-firma-secretaria">
+          <span class="gmx-firma-secretaria__nombre">Bienestar</span>
+          <span class="gmx-firma-secretaria__descriptor">Secretaría de Bienestar</span>
+        </div>
+      </div>
+      <div class="gmx-pleca__legales">
+        Si conoces algún acto de corrupción, repórtalo al 088
+      </div>
+    </div>
+  </div>
+</body>
+</html>

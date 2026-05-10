@@ -1,0 +1,49 @@
+/* ═══════════════════════════════════════════════════════════════
+   gmx-ds · Utilidades
+   Requiere tokens.css
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ─── Fondos institucionales ─── */
+.gmx-bg-guinda        { background-color: var(--gm-guinda); }
+.gmx-bg-guinda-oscuro { background-color: var(--gm-guinda-oscuro); }
+.gmx-bg-verde         { background-color: var(--gm-verde); }
+.gmx-bg-verde-oscuro  { background-color: var(--gm-verde-oscuro); }
+.gmx-bg-oro           { background-color: var(--gm-oro); }
+.gmx-bg-arena         { background-color: var(--gm-arena); }
+.gmx-bg-negro         { background-color: var(--gm-negro); }
+.gmx-bg-gris          { background-color: var(--gm-gris); }
+.gmx-bg-blanco        { background-color: var(--gm-blanco); }
+
+/* ─── Texto institucional ─── */
+.gmx-text-guinda        { color: var(--gm-guinda); }
+.gmx-text-guinda-oscuro { color: var(--gm-guinda-oscuro); }
+.gmx-text-verde         { color: var(--gm-verde); }
+.gmx-text-oro           { color: var(--gm-oro); }
+.gmx-text-arena         { color: var(--gm-arena); }
+.gmx-text-negro         { color: var(--gm-negro); }
+.gmx-text-blanco        { color: var(--gm-blanco); }
+
+/* ─── Tipografía ─── */
+.gmx-display { font-family: var(--gm-font-display); }
+.gmx-body    { font-family: var(--gm-font-body); }
+
+.gmx-font-light    { font-weight: var(--gm-fw-light); }
+.gmx-font-regular  { font-weight: var(--gm-fw-regular); }
+.gmx-font-medium   { font-weight: var(--gm-fw-medium); }
+.gmx-font-semibold { font-weight: var(--gm-fw-semibold); }
+.gmx-font-bold     { font-weight: var(--gm-fw-bold); }
+
+.gmx-text-display { font-size: var(--gm-text-display); }
+.gmx-text-h1      { font-size: var(--gm-text-h1); }
+.gmx-text-h2      { font-size: var(--gm-text-h2); }
+.gmx-text-h3      { font-size: var(--gm-text-h3); }
+.gmx-text-lg      { font-size: var(--gm-text-lg); }
+.gmx-text-base    { font-size: var(--gm-text-base); }
+.gmx-text-sm      { font-size: var(--gm-text-sm); }
+.gmx-text-xs      { font-size: var(--gm-text-xs); }
+
+/* ─── Bordes y línea dorada ─── */
+.gmx-border-top-oro    { border-top: var(--gm-line-dorada); }
+.gmx-border-bottom-oro { border-bottom: var(--gm-line-dorada); }
+.gmx-border-left-oro   { border-left: var(--gm-line-dorada); }
+.gmx-border-right-oro  { border-right: var(--gm-line-dorada); }

@@ -1,0 +1,37 @@
+{
+  "name": "gmx-ds",
+  "version": "1.24.0",
+  "description": "Design system derivado de la Guía de Identidad Gráfica del Gobierno de México 2024–2030",
+  "main": "src/gmx-ds.css",
+  "style": "src/gmx-ds.css",
+  "files": [
+    "src",
+    "tokens",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "design-system",
+    "gobierno-de-mexico",
+    "gob-mx",
+    "css",
+    "design-tokens",
+    "identidad-grafica",
+    "apf",
+    "mexico"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aprendomx/gmx-ds.git"
+  },
+  "homepage": "https://github.com/aprendomx/gmx-ds#readme",
+  "bugs": {
+    "url": "https://github.com/aprendomx/gmx-ds/issues"
+  },
+  "author": "aprendomx",
+  "license": "MIT",
+  "scripts": {
+    "preview": "python3 -m http.server 8080"
+  }
+}

@@ -1,0 +1,84 @@
+/* ═══════════════════════════════════════════════════════════════
+   gmx-ds · Imagotipo
+   ═══════════════════════════════════════════════════════════════
+   Estructura para componer "Gobierno de México" + Escudo Nacional
+   en versiones horizontal y vertical.
+
+   Los archivos oficiales del Escudo deben solicitarse a la
+   Dirección de Imagen e insertarse como SVG/PNG en .gmx-imagotipo__escudo
+   ═══════════════════════════════════════════════════════════════ */
+
+.gmx-imagotipo {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--gmx-font-display);
+  line-height: var(--gmx-lh-tight);
+  /* Área de protección: una "O" alrededor */
+  padding: 1ch;
+}
+
+.gmx-imagotipo__escudo {
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  /* Sustituir por el archivo oficial del Escudo Nacional */
+  background-image: var(--gmx-escudo-url, none);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.gmx-imagotipo__wordmark {
+  display: flex;
+  flex-direction: column;
+}
+
+.gmx-imagotipo__top {
+  font-size: var(--gmx-fs-md);
+  font-weight: var(--gmx-fw-regular);
+  color: var(--gmx-negro);
+  letter-spacing: var(--gmx-ls-tight);
+}
+
+.gmx-imagotipo__bottom {
+  font-size: var(--gmx-fs-xl);
+  font-weight: var(--gmx-fw-bold);
+  color: var(--gmx-guinda-oscuro);
+  letter-spacing: var(--gmx-ls-tight);
+  margin-top: -2px;
+}
+
+/* Variante vertical */
+.gmx-imagotipo--vertical {
+  flex-direction: column;
+  gap: var(--gmx-space-2);
+  text-align: center;
+}
+
+.gmx-imagotipo--vertical .gmx-imagotipo__wordmark {
+  order: 1;
+  align-items: center;
+}
+
+.gmx-imagotipo--vertical .gmx-imagotipo__escudo {
+  order: 2;
+}
+
+/* Variante sobre fondos oscuros */
+.gmx-imagotipo--dark .gmx-imagotipo__top,
+.gmx-imagotipo--dark .gmx-imagotipo__bottom {
+  color: var(--gmx-blanco);
+}
+
+/* Variante a una tinta (alto contraste, sin Joven Mexicana) */
+.gmx-imagotipo--mono .gmx-imagotipo__top,
+.gmx-imagotipo--mono .gmx-imagotipo__bottom {
+  color: currentColor;
+}
+
+/* Escala de grises (70% negro únicamente) */
+.gmx-imagotipo--grayscale .gmx-imagotipo__top,
+.gmx-imagotipo--grayscale .gmx-imagotipo__bottom {
+  color: var(--gmx-gris-70);
+}

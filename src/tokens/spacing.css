@@ -1,0 +1,50 @@
+/* ═══════════════════════════════════════════════════════════════
+   gmx-ds · Espaciado y retícula modular
+   ═══════════════════════════════════════════════════════════════
+   Sistema basado en la unidad "X" definida en la Guía:
+   - Editorial: altura del formato / 10 = X
+   - Plecas: X / 5 = Y
+   ═══════════════════════════════════════════════════════════════ */
+
+:root {
+  /* Escala discreta de espaciado (en px) */
+  --gmx-space-1:  4px;
+  --gmx-space-2:  8px;
+  --gmx-space-3:  12px;
+  --gmx-space-4:  16px;
+  --gmx-space-5:  24px;
+  --gmx-space-6:  32px;
+  --gmx-space-7:  48px;
+  --gmx-space-8:  64px;
+  --gmx-space-9:  96px;
+  --gmx-space-10: 128px;
+
+  /* Retícula editorial (10 módulos) */
+  --gmx-grid-cols: 10;
+
+  /* Línea dorada · uso exclusivo APF */
+  --gmx-line-dorada: 2px solid var(--gmx-oro);
+  --gmx-line-dorada-thin: 1px solid var(--gmx-oro);
+
+  /* Bordes y radios */
+  --gmx-radius-none: 0;
+  --gmx-radius-sm:   2px;
+  --gmx-radius-md:   4px;
+
+  /* Breakpoints */
+  --gmx-bp-sm: 640px;
+  --gmx-bp-md: 768px;
+  --gmx-bp-lg: 980px;
+  --gmx-bp-xl: 1200px;
+}
+
+/* Utilidades de retícula de plecas */
+.gmx-formato-vertical {
+  --x: calc(100% / 10);
+  --y: calc(var(--x) / 5);
+}
+
+.gmx-formato-horizontal {
+  --x: calc(100% / 10);
+  --y: calc(var(--x) / 5);
+}

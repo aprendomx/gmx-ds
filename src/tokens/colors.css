@@ -1,0 +1,34 @@
+/* ═══════════════════════════════════════════════════════════════
+   gmx-ds · Colores institucionales
+   Derivado de la Guía de Identidad Gráfica V1.24 (2024–2030)
+   ═══════════════════════════════════════════════════════════════ */
+
+:root {
+  /* ─── Primarios ─── */
+  --gmx-guinda:        #9b2247; /* PANTONE 7420 C  · Color institucional principal */
+  --gmx-guinda-oscuro: #611232; /* PANTONE 7421 C  · Títulos, plecas, acentos */
+  --gmx-verde:         #1e5b4f; /* PANTONE 626 C   · Variante institucional */
+  --gmx-verde-oscuro:  #002f2a; /* PANTONE 627 C   · Fondos profundos */
+  --gmx-oro:           #a57f2c; /* PANTONE 1255 C  · Línea divisoria APF · acento */
+
+  /* ─── Secundarios ─── */
+  --gmx-arena:         #e6d194; /* PANTONE 7402 C        · Fondo claro suave */
+  --gmx-negro:         #161a1d; /* PANTONE Neutral Black · Texto, fondos oscuros */
+  --gmx-gris:          #98989a; /* PANTONE Cool Gray 7 C · Apoyo neutral */
+
+  /* ─── Escala de grises (uso exclusivo en escala de grises) ─── */
+  --gmx-gris-70: #4d4d4d;
+  --gmx-gris-50: #808080;
+  --gmx-gris-20: #cccccc;
+  --gmx-blanco:  #ffffff;
+
+  /* ─── Equivalencias en RGB para opacidad ─── */
+  --gmx-guinda-rgb:        155 34 71;
+  --gmx-guinda-oscuro-rgb: 97 18 50;
+  --gmx-verde-rgb:         30 91 79;
+  --gmx-verde-oscuro-rgb:  0 47 42;
+  --gmx-oro-rgb:           166 127 44;
+  --gmx-arena-rgb:         231 209 148;
+  --gmx-negro-rgb:         23 27 30;
+  --gmx-gris-rgb:          152 152 154;
+}

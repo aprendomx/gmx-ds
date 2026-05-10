@@ -1,0 +1,51 @@
+/* ═══════════════════════════════════════════════════════════════
+   gmx-ds · Tipografía
+   ═══════════════════════════════════════════════════════════════
+   Familias oficiales:
+   - Patria (display, propietaria del Gobierno de México)
+     Sustituto open-source: Fraunces (Google Fonts)
+   - Noto Sans (body, Google Fonts)
+   ═══════════════════════════════════════════════════════════════ */
+
+:root {
+  /* Familias */
+  --gmx-font-display: 'Patria', 'Fraunces', Georgia, 'Times New Roman', serif;
+  --gmx-font-body:    'Noto Sans', system-ui, -apple-system, sans-serif;
+  --gmx-font-mono:    'JetBrains Mono', 'SF Mono', Menlo, monospace;
+
+  /* Pesos */
+  --gmx-fw-thin:       100;
+  --gmx-fw-extralight: 200;
+  --gmx-fw-light:      300;
+  --gmx-fw-regular:    400;
+  --gmx-fw-medium:     500;
+  --gmx-fw-semibold:   600;
+  --gmx-fw-bold:       700;
+  --gmx-fw-extrabold:  800;
+  --gmx-fw-black:      900;
+
+  /* Escala tipográfica (basada en proporción 1.250 — Major Third) */
+  --gmx-fs-xs:    11px;
+  --gmx-fs-sm:    13px;
+  --gmx-fs-base:  15px;
+  --gmx-fs-md:    18px;
+  --gmx-fs-lg:    22px;
+  --gmx-fs-xl:    28px;
+  --gmx-fs-2xl:   36px;
+  --gmx-fs-3xl:   48px;
+  --gmx-fs-4xl:   64px;
+  --gmx-fs-5xl:   88px;
+
+  /* Interlineado */
+  --gmx-lh-tight:   1.05;
+  --gmx-lh-snug:    1.25;
+  --gmx-lh-normal:  1.55;
+  --gmx-lh-relaxed: 1.7;
+
+  /* Tracking / letter-spacing */
+  --gmx-ls-tight:  -0.02em;
+  --gmx-ls-normal:  0em;
+  --gmx-ls-wide:    0.05em;
+  --gmx-ls-mono:    0.1em;
+  --gmx-ls-caps:    0.15em;
+}

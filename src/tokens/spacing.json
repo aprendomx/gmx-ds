@@ -1,0 +1,43 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "spacing": {
+    "1": { "$value": "4px" },
+    "2": { "$value": "8px" },
+    "3": { "$value": "12px" },
+    "4": { "$value": "16px" },
+    "5": { "$value": "24px" },
+    "6": { "$value": "32px" },
+    "7": { "$value": "48px" },
+    "8": { "$value": "64px" },
+    "9": { "$value": "96px" },
+    "10": { "$value": "128px" }
+  },
+  "layout": {
+    "module-x": {
+      "$value": "calc(100vh / 10)",
+      "$description": "Módulo X · décima parte de la altura del formato. Base del sistema de retículas editorial y de plecas."
+    },
+    "module-y": {
+      "$value": "calc(var(--gm-x) / 5)",
+      "$description": "Módulo Y · quinta parte de X. Define altura de plecas y áreas internas."
+    },
+    "pleca-vertical": {
+      "creditos": { "$value": "calc(var(--gm-y) * 5)", "$description": "5Y" },
+      "legales": { "$value": "var(--gm-y)", "$description": "1Y" }
+    },
+    "pleca-horizontal": {
+      "creditos": { "$value": "calc(var(--gm-y) * 8)", "$description": "8Y" },
+      "legales": { "$value": "var(--gm-y)", "$description": "1Y" }
+    }
+  },
+  "border": {
+    "linea-dorada": {
+      "$value": "2px solid #a57f2c",
+      "$description": "Línea dorada · uso EXCLUSIVO de la APF para separar identidades en convivencia"
+    }
+  },
+  "radius": {
+    "sm": { "$value": "2px" },
+    "md": { "$value": "4px" }
+  }
+}

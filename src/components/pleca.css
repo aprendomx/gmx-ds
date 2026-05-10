@@ -1,0 +1,101 @@
+/* ═══════════════════════════════════════════════════════════════
+   gmx-ds · Pleca publicitaria
+   ═══════════════════════════════════════════════════════════════
+   Pleca para colocación de firmas institucionales en publicidad,
+   mamparas, banners y medios complementarios.
+
+   Estructura:
+   - Área de créditos (5Y)  · firmas institucionales
+   - Área de legales (1Y)   · texto legal o leyendas jurídicas
+   ═══════════════════════════════════════════════════════════════ */
+
+.gmx-pleca {
+  width: 100%;
+  background: var(--gmx-blanco);
+  border-bottom: 4px solid var(--gmx-guinda-oscuro);
+}
+
+.gmx-pleca__creditos {
+  padding: var(--gmx-space-3) var(--gmx-space-5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--gmx-space-5);
+  border-top: var(--gmx-line-dorada);
+}
+
+.gmx-pleca__divisor {
+  width: 1px;
+  height: 32px;
+  background: var(--gmx-oro);
+  flex-shrink: 0;
+}
+
+.gmx-pleca__legales {
+  background: var(--gmx-guinda-oscuro);
+  color: var(--gmx-arena);
+  font-family: var(--gmx-font-mono);
+  font-size: var(--gmx-fs-xs);
+  letter-spacing: var(--gmx-ls-caps);
+  text-transform: uppercase;
+  padding: 5px var(--gmx-space-4);
+  text-align: center;
+}
+
+/* ─── Variantes cromáticas ─── */
+
+.gmx-pleca--guinda {
+  background: var(--gmx-guinda-oscuro);
+  color: var(--gmx-blanco);
+  border-bottom-color: var(--gmx-oro);
+}
+
+.gmx-pleca--verde {
+  background: var(--gmx-verde-oscuro);
+  color: var(--gmx-blanco);
+  border-bottom-color: var(--gmx-oro);
+}
+
+.gmx-pleca--oro {
+  background: var(--gmx-blanco);
+  border-bottom-color: var(--gmx-oro);
+}
+
+.gmx-pleca--gris {
+  background: var(--gmx-blanco);
+  border-bottom-color: var(--gmx-gris);
+}
+
+/* ─── Firma de Secretaría (sin Escudo, para convivencia) ─── */
+
+.gmx-firma-secretaria {
+  font-family: var(--gmx-font-display);
+  font-weight: var(--gmx-fw-bold);
+  color: var(--gmx-guinda-oscuro);
+  line-height: var(--gmx-lh-tight);
+}
+
+.gmx-firma-secretaria__nombre {
+  font-size: var(--gmx-fs-lg);
+  display: block;
+}
+
+.gmx-firma-secretaria__descriptor {
+  font-family: var(--gmx-font-body);
+  font-size: var(--gmx-fs-xs);
+  font-weight: var(--gmx-fw-regular);
+  color: var(--gmx-gris);
+  letter-spacing: var(--gmx-ls-wide);
+  display: block;
+  margin-top: 2px;
+}
+
+.gmx-pleca--guinda .gmx-firma-secretaria,
+.gmx-pleca--verde .gmx-firma-secretaria {
+  color: var(--gmx-blanco);
+}
+
+.gmx-pleca--guinda .gmx-firma-secretaria__descriptor,
+.gmx-pleca--verde .gmx-firma-secretaria__descriptor {
+  color: var(--gmx-arena);
+}

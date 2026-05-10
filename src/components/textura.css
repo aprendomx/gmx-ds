@@ -1,0 +1,58 @@
+/* ═══════════════════════════════════════════════════════════════
+   gmx-ds · Textura oficial
+   ═══════════════════════════════════════════════════════════════
+   La textura oficial es modular y se aplica como background.
+   Combinaciones autorizadas:
+
+   Fondo                Degradado            Opacidad
+   ─────────────────    ─────────────────    ────────
+   Guinda oscuro        Guinda                50% → 0%
+   Verde oscuro         Verde                 50% → 0%
+   Oro                  Arena                 20% → 0%
+   Blanco               Gris                  20% → 0%
+
+   El archivo SVG/PNG oficial debe solicitarse a la
+   Dirección de Imagen y aplicarse vía:
+     --gmx-textura-url: url('ruta/a/textura.svg');
+   ═══════════════════════════════════════════════════════════════ */
+
+.gmx-textura {
+  position: relative;
+  background-image: var(--gmx-textura-url);
+  background-repeat: repeat;
+  background-size: 320px;
+}
+
+/* ─── Combinaciones autorizadas ─── */
+
+.gmx-textura--guinda {
+  background-color: var(--gmx-guinda-oscuro);
+  --gmx-textura-overlay-color: rgba(var(--gmx-guinda-rgb), 0.5);
+}
+
+.gmx-textura--verde {
+  background-color: var(--gmx-verde-oscuro);
+  --gmx-textura-overlay-color: rgba(var(--gmx-verde-rgb), 0.5);
+}
+
+.gmx-textura--oro {
+  background-color: var(--gmx-oro);
+  --gmx-textura-overlay-color: rgba(var(--gmx-arena-rgb), 0.2);
+}
+
+.gmx-textura--blanco {
+  background-color: var(--gmx-blanco);
+  --gmx-textura-overlay-color: rgba(var(--gmx-gris-rgb), 0.2);
+}
+
+/* ─── Aplicaciones en franjas ─── */
+
+.gmx-textura-franja-vertical {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+}
+
+.gmx-textura-franja-horizontal {
+  display: grid;
+  grid-template-rows: 1fr 2fr;
+}

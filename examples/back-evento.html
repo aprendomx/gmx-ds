@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Back para eventos · gmx-ds</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@300;400;700&family=Noto+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../src/gmx-ds.css">
+  <style>
+    body { margin: 0; padding: 32px; background: #f5f5f5; font-family: var(--gmx-font-body); }
+    .back {
+      width: 100%;
+      max-width: 1400px;
+      margin: 0 auto;
+      aspect-ratio: 21 / 9;
+      display: grid;
+      grid-template-columns: 140px 1fr 80px;
+      background: white;
+      border-bottom: 6px solid var(--gmx-guinda-oscuro);
+    }
+    .back__podio {
+      border-right: 1px solid #eee;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .back__contenido {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 32px;
+      gap: 24px;
+    }
+    .back__firmas {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+    .back__color {
+      background: var(--gmx-guinda);
+    }
+    .back__titulo {
+      font-family: var(--gmx-font-display);
+      font-size: 56px;
+      font-weight: 700;
+      color: var(--gmx-guinda-oscuro);
+      line-height: 1;
+      text-align: center;
+    }
+    .back__fecha {
+      font-family: var(--gmx-font-body);
+      font-size: 18px;
+      color: var(--gmx-gris);
+      letter-spacing: 0.05em;
+    }
+  </style>
+</head>
+<body>
+  <div class="back">
+    <div class="back__podio">
+      <div class="gmx-firma-secretaria" style="text-align: center;">
+        <span class="gmx-firma-secretaria__nombre">Bienestar</span>
+        <span class="gmx-firma-secretaria__descriptor">Secretaría de Bienestar</span>
+      </div>
+    </div>
+
+    <div class="back__contenido">
+      <div class="back__firmas">
+        <div class="gmx-imagotipo">
+          <div class="gmx-imagotipo__escudo" style="background: var(--gmx-oro); border-radius: 50%; width: 40px; height: 40px;"></div>
+          <div class="gmx-imagotipo__wordmark">
+            <span class="gmx-imagotipo__top" style="font-size: 14px;">Gobierno de</span>
+            <span class="gmx-imagotipo__bottom" style="font-size: 22px;">México</span>
+          </div>
+        </div>
+        <div class="gmx-pleca__divisor"></div>
+        <div class="gmx-firma-secretaria">
+          <span class="gmx-firma-secretaria__nombre" style="font-size: 18px;">Bienestar</span>
+          <span class="gmx-firma-secretaria__descriptor">Secretaría de Bienestar</span>
+        </div>
+      </div>
+      <h1 class="back__titulo">Foro Nacional<br>de Bienestar 2024</h1>
+      <p class="back__fecha">Ciudad de México · 02.10.2024</p>
+    </div>
+
+    <div class="back__color"></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+// ═══════════════════════════════════════════════════════════════
+// gmx-ds · Mixins de Sass
+// @use './tokens' as gmx;
+// @use './mixins' as *;
+// ═══════════════════════════════════════════════════════════════
+
+@use './tokens' as gmx;
+
+// ─── Mixin: Encabezado institucional ───
+@mixin gmx-header($bg: gmx.$guinda-oscuro, $color: gmx.$blanco) {
+  background: $bg;
+  color: $color;
+  padding: gmx.$space-5 gmx.$space-7;
+  border-bottom: gmx.$line-dorada;
+  font-family: gmx.$font-display;
+}
+
+// ─── Mixin: Pleca con créditos + legales ───
+@mixin gmx-pleca($variant: 'guinda') {
+  display: grid;
+  grid-template-rows: 1fr auto auto;
+
+  .creditos {
+    background: gmx.$blanco;
+    border-top: gmx.$line-dorada;
+    padding: gmx.$space-3 gmx.$space-4;
+  }
+
+  .legales {
+    @if $variant == 'guinda' {
+      background: gmx.$guinda-oscuro;
+      color: gmx.$arena;
+    } @else if $variant == 'verde' {
+      background: gmx.$verde-oscuro;
+      color: gmx.$arena;
+    } @else if $variant == 'oro' {
+      background: gmx.$oro;
+      color: gmx.$blanco;
+    }
+    font-family: gmx.$font-mono;
+    font-size: 9px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 5px gmx.$space-4;
+    text-align: center;
+  }
+}
+
+// ─── Mixin: Texto display estilo Patria Light ───
+@mixin gmx-text-display {
+  font-family: gmx.$font-display;
+  font-weight: 300;
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  color: gmx.$guinda-oscuro;
+}
+
+// ─── Mixin: Sistema modular X/Y ───
+@mixin gmx-modular-grid($formato: 'vertical') {
+  --gmx-x: calc(100vh / 10);
+  --gmx-y: calc(var(--gmx-x) / 5);
+
+  @if $formato == 'vertical' {
+    .pleca-creditos { height: calc(var(--gmx-y) * 5); }
+    .pleca-legales  { height: var(--gmx-y); }
+  } @else {
+    .pleca-creditos { height: calc(var(--gmx-y) * 8); }
+    .pleca-legales  { height: var(--gmx-y); }
+  }
+}

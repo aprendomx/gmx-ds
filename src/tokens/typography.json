@@ -1,0 +1,55 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "typography": {
+    "fontFamily": {
+      "display": {
+        "$value": "'Patria', 'Fraunces', Georgia, serif",
+        "$description": "Patria es la fuente institucional propietaria del Gobierno de México. Fraunces se usa como fallback open-source para previews y entornos sin la fuente licenciada.",
+        "$extensions": {
+          "official": "Patria",
+          "fallback": "Fraunces",
+          "use": "Títulos destacados, frases breves, firmas de Secretarías"
+        }
+      },
+      "body": {
+        "$value": "'Noto Sans', system-ui, -apple-system, sans-serif",
+        "$description": "Noto Sans para cuerpos de texto, documentación y publicidad",
+        "$extensions": {
+          "source": "https://fonts.google.com/noto/specimen/Noto+Sans",
+          "use": "Cuerpo de texto, documentación oficial, materiales de publicidad"
+        }
+      }
+    },
+    "fontWeight": {
+      "patria": {
+        "light": { "$value": 300 },
+        "regular": { "$value": 400 },
+        "bold": { "$value": 700 }
+      },
+      "noto-sans": {
+        "thin": { "$value": 100 },
+        "extralight": { "$value": 200 },
+        "light": { "$value": 300 },
+        "regular": { "$value": 400 },
+        "medium": { "$value": 500 },
+        "semibold": { "$value": 600 },
+        "bold": { "$value": 700 },
+        "extrabold": { "$value": 800 },
+        "black": { "$value": 900 }
+      }
+    },
+    "scale": {
+      "display": {
+        "$value": "clamp(48px, 7vw, 88px)",
+        "$description": "Títulos hero · Patria Light"
+      },
+      "h1": { "$value": "clamp(32px, 4vw, 48px)" },
+      "h2": { "$value": "28px" },
+      "h3": { "$value": "22px" },
+      "body-lg": { "$value": "18px" },
+      "body": { "$value": "15px" },
+      "body-sm": { "$value": "13px" },
+      "caption": { "$value": "11px" }
+    }
+  }
+}
